@@ -8,7 +8,6 @@ export default function Footer() {
 
         {/* قسم شعار/وصف الموقع */}
         <div className="space-y-4">
-          <h2 className="text-2xl font-bold text-blue-400">MyPortfolio</h2>
           <p className="text-gray-400">
             Frontend Developer Portfolio showcasing projects, skills, and contact info.
           </p>

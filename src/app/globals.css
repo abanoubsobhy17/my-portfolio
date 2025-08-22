@@ -41,3 +41,17 @@ body {
   opacity: 0.8;
   animation: twinkle 2s infinite ease-in-out;
 }
+.section-title {
+  position: relative; /* لو عايز تعمل position */
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 6rem; /* نفس w-24 */
+  height: 0.25rem; /* نفس h-1 */
+  background-color: #38bdf8; /* لون الخط */
+  border-radius: 9999px; /* rounded-full */
+  margin: 0.5rem auto 0 auto; /* spacing top and center */
+}
+
